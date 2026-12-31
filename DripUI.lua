@@ -654,6 +654,7 @@ function Drip:CreateWindow(cfg)
 
 	local main = make("Frame", { AnchorPoint = Vector2.new(0.5, 0.5), Position = UDim2.fromScale(0.5, 0.5), Size = UDim2.fromOffset(width, height),
 		BackgroundColor3 = Color3.new(1,1,1), Active = true, Parent = Gui }, { corner(16) })
+	W.Frame = main -- exposto pra permitir salvar/restaurar o tamanho da janela de fora da lib
 	local bg = make("UIGradient", { Rotation = 90, Parent = main })
 	local function paintBg() bg.Color = ColorSequence.new(T.Panel, T.Bg) end
 	paintBg()
